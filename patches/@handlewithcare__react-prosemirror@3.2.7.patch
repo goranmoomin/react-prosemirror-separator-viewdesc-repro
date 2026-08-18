@@ -1,0 +1,27 @@
+diff --git a/dist/cjs/components/SeparatorHackView.js b/dist/cjs/components/SeparatorHackView.js
+index 763b365c1ced1a0408f590168c5a14da8bc1f753..0549fa69c68818e77364dcf400788a0cc3efb3ed 100644
+--- a/dist/cjs/components/SeparatorHackView.js
++++ b/dist/cjs/components/SeparatorHackView.js
+@@ -80,7 +80,6 @@ function SeparatorHackView(param) {
+         const lastSibling = nonHackSiblings[nonHackSiblings.length - 1];
+         if ((_browser.browser.safari || _browser.browser.chrome) && lastSibling?.dom?.contentEditable == "false") {
+             setShouldRender(true);
+-            return;
+         }
+         if (!ref.current) return;
+         if (!viewDescRef.current) {
+diff --git a/dist/esm/components/SeparatorHackView.js b/dist/esm/components/SeparatorHackView.js
+index 3e27025e670d4bc9197e72ce9865e869a41d3309..25f89ab582d1e61f5971188ee4f02bea0bb8552d 100644
+--- a/dist/esm/components/SeparatorHackView.js
++++ b/dist/esm/components/SeparatorHackView.js
+@@ -29,7 +29,6 @@ export function SeparatorHackView(param) {
+         const lastSibling = nonHackSiblings[nonHackSiblings.length - 1];
+         if ((browser.safari || browser.chrome) && lastSibling?.dom?.contentEditable == "false") {
+             setShouldRender(true);
+-            return;
+         }
+         if (!ref.current) return;
+         if (!viewDescRef.current) {
+diff --git a/src/tiptap/README.md b/src/tiptap/README.md
+deleted file mode 100644
+index 72f4b2501664b3eda609bc6bad8eb14dac2995f2..0000000000000000000000000000000000000000
