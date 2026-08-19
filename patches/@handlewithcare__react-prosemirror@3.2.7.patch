@@ -22,6 +22,3 @@ index 3e27025e670d4bc9197e72ce9865e869a41d3309..25f89ab582d1e61f5971188ee4f02bea
          }
          if (!ref.current) return;
          if (!viewDescRef.current) {
-diff --git a/src/tiptap/README.md b/src/tiptap/README.md
-deleted file mode 100644
-index 72f4b2501664b3eda609bc6bad8eb14dac2995f2..0000000000000000000000000000000000000000
